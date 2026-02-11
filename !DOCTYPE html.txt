@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marketplace Content & AI Listing Optimization</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: #ffffff;
+      color: #111;
+      line-height: 1.5;
+    }
+    .wrapper {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+    h1 {
+      font-size: 40px;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      font-size: 22px;
+      margin-top: 64px;
+      margin-bottom: 16px;
+    }
+    p {
+      max-width: 720px;
+    }
+    .sub {
+      color: #666;
+      font-size: 18px;
+    }
+    ul {
+      padding-left: 18px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    .case {
+      margin-top: 24px;
+      padding: 24px;
+      border: 1px solid #e5e5e5;
+      background: #fafafa;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+    .links a {
+      margin-right: 24px;
+      color: #000;
+      text-decoration: none;
+      border-bottom: 1px solid #000;
+      padding-bottom: 2px;
+    }
+    footer {
+      margin-top: 80px;
+      font-size: 14px;
+      color: #666;
+    }
+    @media (max-width: 768px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+      h1 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="wrapper">
+
+    <!-- HERO -->
+    <h1>Marketplace Content & AI-Driven Listing Optimization</h1>
+    <p class="sub">
+      SEO, Produktlistings und visuelle Optimierung für E-Commerce & Marktplätze.<br>
+      Fokus auf Klarheit, Vergleichbarkeit und Skalierbarkeit.
+    </p>
+
+    <!-- WHAT I DO -->
+    <h2>Was ich mache</h2>
+    <ul>
+      <li>SEO-optimierte Produktlistings (Frontend & Backend)</li>
+      <li>KI-gestützte Visuals für E-Commerce</li>
+      <li>A/B-Testing von Titeln und Produktbildern</li>
+      <li>Strukturierte Inhalte für große Produktkataloge</li>
+    </ul>
+
+    <!-- CASE -->
+    <h2>Featured Case</h2>
+    <div class="case">
+      <strong>Esszimmerstuhl – Marketplace Optimization</strong>
+
+      <div class="grid">
+        <div>
+          <p><strong>Problem</strong></p>
+          <p class="sub">
+            Generisches Produktlisting mit geringer Sichtbarkeit und
+            fehlender Vergleichbarkeit im Marketplace.
+          </p>
+        </div>
+
+        <div>
+          <p><strong>Maßnahmen</strong></p>
+          <ul>
+            <li>SEO-optimierter Produkttitel & Beschreibung</li>
+            <li>Backend-Keywords zur Suchabdeckung</li>
+            <li>A/B-Test von Frontend-Titeln</li>
+            <li>Visual A/B: Freisteller vs. Anwendungskontext</li>
+            <li>KI-gestützte Bildgenerierung</li>
+          </ul>
+        </div>
+      </div>
+
+      <p><strong>Optimierungsziel</strong></p>
+      <ul>
+        <li>Höhere Klickrate im Produktgrid</li>
+        <li>Längere Verweildauer auf der Produktdetailseite</li>
+        <li>Reduzierung von Kaufunsicherheit</li>
+      </ul>
+    </div>
+
+    <!-- HOW -->
+    <h2>Arbeitsweise</h2>
+    <ul>
+      <li>Klar strukturiert</li>
+      <li>Business-orientiert</li>
+      <li>Skalierbar für Marktplätze</li>
+      <li>Ohne unnötige Deko</li>
+    </ul>
+
+    <!-- LINKS -->
+    <h2>Links</h2>
+    <div class="links">
+      <a href="CV_LINK_HIER" target="_blank">CV (PDF)</a>
+      <a href="PORTFOLIO_LINK_HIER" target="_blank">Portfolio (PDF)</a>
+      <a href="LINKEDIN_LINK_HIER" target="_blank">LinkedIn</a>
+    </div>
+
+    <footer>
+      Berlin · Remote · Deutsch / Englisch
+    </footer>
+
+  </main>
+</body>
+</html>
